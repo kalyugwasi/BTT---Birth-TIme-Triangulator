@@ -76,7 +76,7 @@ class TestChartCalculation:
         assert "Lagna" in chart.divisional_charts["D10"]
 
     def test_generate_120_candidate_charts(self):
-        """Phase 2 core requirement: calculate exactly 120 candidate charts."""
+        """Calculate exactly 120 candidate charts."""
         start_dt = parse_datetime_with_tz("1990-05-15", "14:00:00", "Asia/Kolkata")
         end_dt = parse_datetime_with_tz("1990-05-15", "16:00:00", "Asia/Kolkata")
         timestamps = generate_candidate_times(start_dt, end_dt, num_candidates=120)

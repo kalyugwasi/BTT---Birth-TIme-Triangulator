@@ -1,4 +1,4 @@
-"""Tests for life events, astrological rules, and deterministic scoring (Phase 4)."""
+"""Tests for life events, astrological rules, and deterministic scoring."""
 
 import pytest
 

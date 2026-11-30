@@ -1,12 +1,4 @@
-"""Command-line interface for the Birth Time Research & Rectification Engine.
-
-Supports:
-- Generating candidate times and Kundalis (Phase 1 & 2)
-- Database persistence in SQLite and CSV/JSON export (Phase 3)
-- Life-event recording and deterministic scoring (Phase 4)
-- Candidate ranking and interval refinement (Phase 5)
-- Research validation and baseline testing (Phase 6)
-"""
+"""Command-line interface for Birth Time Triangulator."""
 
 from __future__ import annotations
 
@@ -62,7 +54,7 @@ def create_parser() -> argparse.ArgumentParser:
     """Create and configure the command-line argument parser."""
     parser = argparse.ArgumentParser(
         prog="birth-time-research",
-        description="Birth Time Research & Rectification Engine (Phases 1 - 6)",
+        description="Birth Time Triangulator",
     )
     parser.add_argument("--db", type=str, default=None, help="Custom SQLite database file path")
 

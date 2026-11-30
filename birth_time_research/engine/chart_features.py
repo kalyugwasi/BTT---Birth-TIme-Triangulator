@@ -174,7 +174,7 @@ def get_planetary_aspects(
 def extract_chart_features(chart: CandidateChart) -> Dict[str, Any]:
     """Extract a comprehensive feature dictionary from a CandidateChart.
 
-    Used by downstream scoring engines in Phase 4.
+    Used by downstream scoring engines.
 
     Args:
         chart: CandidateChart instance.

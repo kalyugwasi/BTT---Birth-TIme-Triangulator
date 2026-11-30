@@ -1,4 +1,4 @@
-"""Tests for interval refinement, validation reports, and baselines (Phases 5 & 6)."""
+"""Tests for interval refinement, validation reports, and baselines."""
 
 from pathlib import Path
 import pytest

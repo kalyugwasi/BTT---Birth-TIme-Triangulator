@@ -1,4 +1,4 @@
-"""Tests for SQLite persistence and machine-readable exports (Phase 3)."""
+"""Tests for SQLite persistence and machine-readable exports."""
 
 import csv
 import json

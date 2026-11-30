@@ -1,4 +1,4 @@
-"""Unit and integration tests for Phase 7: Local AI Event Classification."""
+"""Unit and integration tests for local AI event classification."""
 
 import json
 from unittest.mock import MagicMock, patch
