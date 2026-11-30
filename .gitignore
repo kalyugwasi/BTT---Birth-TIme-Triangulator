@@ -1,0 +1,54 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*.der
+secrets.*
+credentials.*
+
+# Private research inputs and generated local data
+# The data directory holds private experiments, birth details, and life events.
+birth_time_research/data/*
+!birth_time_research/data/.gitkeep
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.sqlite-*
+/candidates.json
+/bhunna_candidates.json
+
+# Keep private CLI exports in one of these folders.
+/exports/
+/output/
+/outputs/
+/reports/
+/results/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor and operating-system files
+.DS_Store
+.idea/
+.vscode/
